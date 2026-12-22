@@ -1,0 +1,35 @@
+<h1 align="center">Med Amine Labaoui</h1>
+<p align="center"><b>Full-Stack Developer · Web, Mobile and AI · Tunisia, working remotely</b></p>
+<p align="center">
+  <a href="https://medamine004.github.io/">Portfolio</a> ·
+  <a href="mailto:aminelapa2021@gmail.com">aminelapa2021@gmail.com</a>
+</p>
+
+---
+
+I build software for real businesses: multi-tenant platforms, Flutter apps, Firebase and PHP back ends, and AI features with guard-rails. I work with AI coding agents (such as Claude Code). I define what gets built, make the architecture and product decisions, review the output and test it, and every project keeps an honest record of what works and what is still missing.
+
+I work in **Arabic, French and English**, and my products support Arabic right-to-left interfaces.
+
+### Selected projects
+
+| Project | What it is | Stack | Status |
+|---|---|---|---|
+| [Loyalty Club](https://medamine004.github.io/projects/loyalty-club.html) | Multi-tenant loyalty and customer-engagement platform for local businesses | Flutter, React, TypeScript, Firebase, Cloudflare Workers | In development, tested on emulators and staging |
+| [AI Receptionist Platform](https://medamine004.github.io/projects/ai-receptionist-platform.html) | AI receptionist for salons and clinics that only answers from the business's own data | PHP 8.4, Slim, MySQL, React 19, Docker | In development, runs locally |
+| [Discover Tunisia](https://medamine004.github.io/projects/discover-tunisia.html) | Offline Android tourism guide (team leader, team of four) | Flutter, Dart, OpenStreetMap | Working app |
+| [Campus Booking](https://medamine004.github.io/projects/campus-booking.html) | Campus room booking with QR check-in and an AI booking assistant | Flutter, Firebase, AI Logic | Works on emulators |
+| [Digital menus](https://medamine004.github.io/projects/digital-menus.html) | QR menus and a Firebase menu dashboard for cafés and restaurants | HTML, CSS, JavaScript, Firebase | Live |
+| [zafaf.tn invitations](https://medamine004.github.io/projects/zafaf-invitations.html) | Animated digital wedding invitations | HTML, CSS, JavaScript | Live demos |
+
+Code for the business projects is private; case studies, architecture and screenshots are on the [portfolio](https://medamine004.github.io/).
+
+### Technologies I have used in these projects
+
+**Mobile:** Flutter, Dart · **Front end:** React, TypeScript, JavaScript, Vite, Tailwind CSS, PWA
+**Back end:** Firebase Cloud Functions, PHP 8.4 (Slim), Node.js, REST APIs · **Data and cloud:** Firestore, MySQL, Firebase Auth, FCM, Cloudflare Workers, Docker, GitHub Pages
+**AI:** OpenAI API, Claude API, Firebase AI Logic · **Testing:** Flutter tests, Vitest, Playwright, PHPUnit, PHPStan, Firestore rules tests
+
+### Working together
+
+Available for remote projects with clients in Europe, North America, the Gulf and Africa: web platforms and dashboards, Flutter apps, system integrations and AI features. Email me with the problem you want to solve.
