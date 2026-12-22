@@ -2,7 +2,8 @@
 <p align="center"><b>Full-Stack Developer · Web, Mobile and AI · Tunisia, working remotely</b></p>
 <p align="center">
   <a href="https://medamine004.github.io/">Portfolio</a> ·
-  <a href="mailto:aminelapa2021@gmail.com">aminelapa2021@gmail.com</a>
+  <a href="mailto:aminelapa2021@gmail.com">aminelapa2021@gmail.com</a> ·
+  <a href="https://medamine004.github.io/assets/Med-Amine-Labaoui-CV.pdf">CV (PDF)</a>
 </p>
 
 ---
@@ -11,7 +12,17 @@ I build software for real businesses: multi-tenant platforms, Flutter apps, Fire
 
 I work in **Arabic, French and English**, and my products support Arabic right-to-left interfaces.
 
-### Selected projects
+### Products with live demos and public code
+
+| Product | What it is | Stack | Tests |
+|---|---|---|---|
+| [Pipeline AI](https://github.com/medamine004/pipeline-ai) · [demo](https://medamine004.github.io/pipeline-ai/) | Multi-tenant sales CRM: pipelines, forecasting, sequences, and AI features called only from the server, inside a budget | React, TypeScript, Node.js, SQLite, OpenAI API, Docker | 105 Vitest, 11 Playwright with axe |
+| [ClinicFlow](https://github.com/medamine004/clinicflow) · [demo](https://medamine004.github.io/clinicflow/) | Clinic management: online booking, schedules, private clinical notes, billing, audit log | React, TypeScript, Node.js, SQLite | 87 Vitest, 13 Playwright with axe |
+| [StockPilot](https://github.com/medamine004/stockpilot) · [demo](https://medamine004.github.io/stockpilot/) | Offline-first inventory whose sync cannot oversell | React, TypeScript, Node.js, SQLite, service worker | 67 Vitest, 10 Playwright with axe |
+
+The demos run in the browser with fictional data. Each repository says what is not done yet and how the code was written: by an AI coding assistant under my direction, with me setting requirements, making the decisions and supervising testing and review.
+
+### Other projects
 
 | Project | What it is | Stack | Status |
 |---|---|---|---|
@@ -27,8 +38,8 @@ Code for the business projects is private; case studies, architecture and screen
 ### Technologies I have used in these projects
 
 **Mobile:** Flutter, Dart · **Front end:** React, TypeScript, JavaScript, Vite, Tailwind CSS, PWA
-**Back end:** Firebase Cloud Functions, PHP 8.4 (Slim), Node.js, REST APIs · **Data and cloud:** Firestore, MySQL, Firebase Auth, FCM, Cloudflare Workers, Docker, GitHub Pages
-**AI:** OpenAI API, Claude API, Firebase AI Logic · **Testing:** Flutter tests, Vitest, Playwright, PHPUnit, PHPStan, Firestore rules tests
+**Back end:** Node.js, REST APIs, OpenAPI, Firebase Cloud Functions, PHP 8.4 (Slim) · **Data and cloud:** SQLite, Firestore, MySQL, Firebase Auth, FCM, Cloudflare Workers, Docker, GitHub Actions, GitHub Pages
+**AI:** OpenAI API, Claude API, Firebase AI Logic · **Testing:** Vitest, Testing Library, Playwright, axe-core, Flutter tests, PHPUnit, PHPStan, Firestore rules tests
 
 ### Working together
 
